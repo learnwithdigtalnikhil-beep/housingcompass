@@ -1,0 +1,25 @@
+<form id="bl-form" role="search"><input type="search" aria-label="Search Bangalore projects" placeholder="Search projects, developers or localities"></form>
+<div class="bl-count"><b id="bl-total" role="status">TOTAL projects</b></div>
+<div id="bl-list">CARDS</div></main>
+<script>
+(()=>{
+const form=document.getElementById('bl-form'),q=form.querySelector('input'),items=[...document.querySelectorAll('#bl-list article')];
+const norm=x=>x.toLowerCase().replace(/bengaluru|blr\b/g,'bangalore').replace(/\broad\b/g,'rd').replace(/(\d)\s*bhk/g,'$1bhk').replace(/[^a-z0-9.]+/g,' ').trim();
+const keys=items.map(el=>norm([...el.querySelectorAll('span,h3,b')].map(v=>v.textContent).join(' ')+' '+el.dataset.dev+' '+el.dataset.zone+' Bangalore '+el.dataset.kind+' '+el.dataset.beds));
+function filter(){
+ const terms=norm(q.value.replace(/\b(?:in|near|projects?)\b/gi,' ')).split(' ');let n=0;
+ items.forEach((el,i)=>{el.hidden=!(terms.every(t=>/bhk$/.test(t)?norm(el.dataset.beds).split(' ').includes(t):keys[i].includes(t)));if(!el.hidden)n++});
+ document.getElementById('bl-total').textContent=n?n+' project'+(n===1?'':'s'):'No matches. Try a different search.';
+}
+form.oninput=filter;form.onsubmit=e=>{e.preventDefault();filter()};
+const params=new URLSearchParams(location.search);
+q.value=['area','dev','zone','kind','beds','status'].map(k=>params.get(k)).filter(Boolean).join(' ');
+
+filter();
+function bookmark(){
+ const item=document.getElementById(location.hash.slice(1));
+ if(items.includes(item))location.replace(item.querySelector('h3 a').href)
+}
+window.addEventListener('hashchange',bookmark);bookmark();
+})();
+</script>

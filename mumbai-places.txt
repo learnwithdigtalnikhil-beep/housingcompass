@@ -1,0 +1,33 @@
+Mahalaxmi|Mahalaxmi Racecourse|Jaslok Hospital|Mahalaxmi railway station|Mumbai Coastal Road, Haji Ali|Lower Parel
+Matunga|Five Gardens|King’s Circle Garden|Matunga railway station|Eastern Express Highway, Sion|Dadar
+Andheri|Holy Spirit Hospital|Mahakali Caves|Gundavali metro station|Western Express Highway, Andheri|MIDC Andheri East
+Vikhroli|Godrej Memorial Hospital|R City Mall|Vikhroli railway station|Eastern Express Highway, Vikhroli|Godrej One
+Borivali West|Don Bosco High School Borivali|Maharashtra Nagar Garden Borivali|Borivali railway station|Borivali West metro station|Mindspace Malad
+Worli|Worli Sea Face|Phoenix Palladium|Worli metro station|Bandra Worli Sea Link|One World Center Lower Parel
+Goregaon|Oberoi Mall|Oberoi International School OGC|Dindoshi metro station|Goregaon railway station|Commerz Goregaon
+Borivali East|Sanjay Gandhi National Park|Sky City Mall|Devipada metro station|Borivali railway station|Oberoi Garden City Goregaon
+Bhandup|Fortis Hospital Mulund|R Mall Mulund|Nahur railway station|LBS Marg Bhandup|Hiranandani Business Park Powai
+Versova|Versova Beach|Kokilaben Dhirubhai Ambani Hospital|Versova metro station|Andheri railway station|Andheri West, Lokhandwala
+Wadala|Five Gardens|KEM Hospital Parel|Wadala Road railway station|Eastern Freeway Wadala|One International Center Lower Parel
+Kandivali|Growel’s 101 Mall|Thakur College of Science and Commerce|Akurli metro station|Kandivali railway station|Oberoi Garden City Goregaon
+Chembur|Bombay Presidency Golf Club|K J Somaiya Hospital|Chembur railway station|Eastern Freeway, Chembur|Bandra Kurla Complex
+Powai|Powai Lake|Dr L H Hiranandani Hospital|JVLR Powai|Kanjurmarg railway station|Hiranandani Business Park Powai
+Malad East|Oberoi Mall|Sanjeevani Hospital Malad East|Kurar metro station|Malad railway station|NESCO Goregaon
+Sewri|KEM Hospital Parel|Sewri Fort|Sewri railway station|Atal Setu Mumbai entrance|Parel Mumbai
+Mahim|Shivaji Park|P D Hinduja Hospital Mahim|Mahim Junction railway station|Bandra Worli Sea Link|Bandra Kurla Complex
+Malabar Hill|Hanging Gardens Mumbai|Priyadarshini Park|Grant Road railway station|Kemps Corner|Nariman Point
+JVLR|Jogeshwari Caves|Holy Spirit Hospital|Jogeshwari railway station|Western Express Highway Jogeshwari|SEEPZ Andheri
+Andheri West|Lokhandwala Market|Infiniti Mall Andheri|Lower Oshiwara metro station|Andheri railway station|Mindspace Malad
+Altamount|Jaslok Hospital|Kemps Corner|Grant Road railway station|Mumbai Coastal Road Haji Ali|Nariman Point
+Juhu|Juhu Beach|Prithvi Theatre|Vile Parle railway station|Santacruz railway station|Bandra Kurla Complex
+Bandra East|Jio World Plaza|Asian Heart Institute|Bandra railway station|Bandra Kurla Complex metro station|Bandra Kurla Complex
+Bandra West|Mount Mary Basilica|Bandstand Promenade|Bandra railway station|Bandra Worli Sea Link|Bandra Kurla Complex
+Pali Hill|Carter Road Promenade|Linking Road Market Bandra|Khar Road railway station|Bandra railway station|Bandra Kurla Complex
+Goregaon West|Inorbit Mall Malad|SRV Hospital Goregaon|Goregaon railway station|Goregaon West metro station|Mindspace Malad
+Matunga West|Shivaji Park|P D Hinduja Hospital Mahim|Matunga Road railway station|Dadar railway station|Lower Parel
+Santacruz|Grand Hyatt Mumbai|University of Mumbai Kalina Campus|Santacruz railway station|Santacruz Chembur Link Road|Bandra Kurla Complex
+Girgaon|Girgaon Chowpatty|Saifee Hospital|Charni Road railway station|Marine Drive Mumbai|Nariman Point
+Mulund|R Mall Mulund|Fortis Hospital Mulund|Mulund railway station|LBS Marg Mulund|Wagle Estate Thane
+Malad West|Inorbit Mall Malad|Infiniti Mall Malad|Malad West metro station|Malad railway station|Mindspace Malad
+Sion|Maharashtra Nature Park|Sion Hospital|Sion railway station|BKC Connector Sion|Bandra Kurla Complex
+Kanjurmarg|Powai Lake|Dr L H Hiranandani Hospital|Kanjurmarg railway station|JVLR and LBS Marg junction|Hiranandani Business Park Powai

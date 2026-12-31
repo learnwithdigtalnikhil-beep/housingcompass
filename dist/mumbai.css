@@ -1,0 +1,51 @@
+.mb{margin:auto;padding:24px 0 70px}
+.mb-cover{background:linear-gradient(90deg,#080f2df5,#0b1c3e95 55%,#0a0e2b10),url(/cities/mumbai.webp) center 48%/cover;color:white;padding:clamp(34px,6vw,88px) 6%;border-radius:18px}
+.mb-cover h1{font-size:clamp(46px,7vw,92px);line-height:1;margin:16px 0;color:white}
+.mb-cover p{margin:0;color:white;max-width:320px}.mb-cover small{color:#f9d994}
+.mb-controls{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.mb-controls{grid-template-columns:1.35fr 1.25fr 1fr .75fr}
+.mb-controls>*{font:500 15px Outfit;min-width:0;width:100%;background:white;border-radius:10px;border:1px solid #cad3e0;padding:14px;color:#0a0e2b}
+.mb-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mb-meta{margin:18px 0}.mb-meta button{background:none;color:#182e55;text-decoration:underline}
+.mb #projects{display:block;width:100%;min-width:0}
+.mb-meta button:hover{color:white}
+.mb #bl-list article:not([hidden]){display:grid;grid-template-columns:120px minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) max-content;align-items:center;gap:20px}
+.mb #bl-list article>div{min-width:0;overflow-wrap:anywhere}
+.mb #bl-list article>div>span,.mb #bl-list article>div>b{display:block;line-height:1.35}
+.mb #bl-list h3{margin:6px 0}
+.mb #bl-list button{white-space:nowrap}
+.mb-caption{position:absolute;right:12px;top:12px;background:#08122ed9;color:white;padding:4px 10px;font-size:11px;border-radius:6px}
+.mb #bl-list .bl-photo{width:100%;height:84px}
+@media(max-width:970px){.mb-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){
+ .mb #bl-list article:not([hidden]){grid-template-columns:1fr 1fr;gap:15px;padding:16px}
+ .mb #bl-list .bl-photo{grid-column:1/-1;height:clamp(150px,45vw,260px)}
+ .mb #bl-list article>div:first-of-type,.mb #bl-list button{grid-column:1/-1}
+ .mb #bl-list article>div>b{font-size:17px}
+ .mb-controls{gap:8px}.mb-controls>*{font-size:16px;padding:12px 6px}
+ .mb-controls input,.mb-controls select:last-child{grid-column:1/-1}
+}
+#location .mapbox iframe{width:100%;flex:1;min-height:345px;border:0}
+#location .poi{color:var(--blue);text-decoration:none}
+#location .poi:hover div{text-decoration:underline}
+#location .poi b{color:#644b17;background:#f5efe1}
+#location .paths{margin-top:24px}
+.harbor .stripe{overflow-wrap:anywhere}
+#photos .gallery button{width:100%;height:100%;min-width:0;min-height:0}
+.harbor .bl-related img{width:100%;height:155px;object-fit:cover;border-radius:7px;margin-bottom:14px;display:block}
+@media(max-width:560px){#location .mapbox iframe{min-height:260px}}
+.harbor .plaque .spec{margin-bottom:12px}
+#about .snapshot-heading{font:650 21px Outfit,Arial;margin:26px 0 12px}
+#about .facts dd{font-size:clamp(18px,1.65vw,24px);line-height:1.22}
+@media(max-width:420px){#about .facts{grid-template-columns:1fr}#about .facts div+div{border-top:1px solid #dbe3ef}}
+#about .facts div{min-width:0;overflow-wrap:anywhere}
+#about details{border-top:1px solid #ccd5e1;padding:16px 0}
+#about summary{cursor:pointer;font-weight:600;overflow-wrap:anywhere}
+#about .facts dd{white-space:pre-line}
+#about .mb-overview{background:white;padding:36px 28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 24px;border-radius:14px;margin:24px 0}
+#about .mb-overview div{position:relative;padding-left:50px;display:flex;flex-direction:column-reverse;justify-content:center;min-width:0;overflow-wrap:anywhere}
+#about .mb-overview svg{position:absolute;left:0;top:50%;transform:translateY(-50%);width:36px;height:36px;fill:none;stroke:#50555c;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+#about .mb-overview dt{font:400 15px/1.35 Outfit,Arial;color:#252939;text-transform:none;letter-spacing:0}
+#about .mb-overview dd{font:600 clamp(17px,1.45vw,22px)/1.23 Outfit,Arial;color:#916c25;margin:0 0 5px}
+@media(max-width:1050px){#about .mb-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:610px){#about .mb-overview{padding:22px 14px;gap:24px 14px}#about .mb-overview div{padding:0;justify-content:flex-end;padding-top:34px}#about .mb-overview svg{width:26px;height:26px;top:0;transform:none}#about .mb-overview dd{font-size:16px}#about .mb-overview dt{font-size:13px}}

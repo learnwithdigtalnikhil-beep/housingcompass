@@ -1,0 +1,57 @@
+<style>
+.finder{margin:0 0 36px;scroll-margin-top:96px}
+.finder form{display:flex;align-items:center;gap:14px;padding:10px 10px 10px 22px;background:white;border-radius:16px;border:1px solid #dbe3ef;box-shadow:0 5px 18px #0a0e2b0b}
+.finder form:focus-within{border-color:var(--gold);box-shadow:0 0 0 2px #d2b36e33}
+.finder form svg{flex:none;color:var(--blue)}
+.finder input{min-width:0;max-width:none;flex:1;width:100%;padding:12px 0;font:500 17px Outfit,Arial;cursor:text;border:0;outline:none}
+.finder button{background:var(--blue);padding:14px 30px;color:white}
+.finder button:hover{background:#244674}
+#matches:not(:empty){margin-top:10px;border:1px solid #dbe3ef;background:white;border-radius:14px;max-height:min(420px,48vh);overflow:auto}
+#matches a{display:flex;justify-content:space-between;gap:14px;padding:15px 20px;border-bottom:1px solid #edf0f6;align-items:center;font:600 17px Outfit,Arial}
+#matches a span{text-align:right;color:#45597a;font-size:14px;font-weight:500}
+#matches a:hover,#matches a:focus{background:#fffaef;text-decoration:none;outline-offset:-3px}
+#matches p{padding:12px 18px;margin:0;background:#fff9ed;font:500 14px/1.5 Outfit,Arial}
+#matches a span{max-width:65%;line-height:1.5}
+@media(max-width:620px){#matches a span{max-width:100%;text-align:left}}
+@media(max-width:620px){.finder form{padding:7px 7px 7px 12px;gap:8px}.finder button{padding:12px}.finder input{font-size:16px}#matches a{flex-direction:column;align-items:start;gap:3px;padding:12px 15px}#matches a span{text-align:left}}
+</style>
+<div class="finder" id="search">
+<form role="search"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" maxlength="180" aria-label="Search cities, localities, projects, developers, property types or plots" aria-controls="matches" placeholder="What are you looking for?" autocomplete="off" enterkeyhint="search">
+<button type="submit">Search</button></form>
+<div id="matches" aria-live="polite" aria-label="Search results"></div>
+</div>
+<script>
+(()=>{
+const entries=SEARCH_INDEX;
+const root=document.querySelector('.finder'),field=root.querySelector('input'),list=root.querySelector('#matches');
+
+/*MODEL*/
+const find=makeSearch(entries);
+function message(text){
+ const p=document.createElement('p');p.textContent=text;list.append(p)
+}
+function render(){
+ list.replaceChildren();
+ if(!field.value.trim())return;
+ const result=find(field.value);
+ if(result.budget||!result.rows.length)message(result.message);
+ for(const {url,name,type,price} of result.rows){
+  const a=document.createElement('a'),meta=document.createElement('span');
+  a.href=url+(price?'#prices':'');a.textContent=name;meta.textContent=type+' →';a.append(meta);list.append(a);
+ }
+ list.scrollTop=0;
+}
+field.addEventListener('input',render);
+field.addEventListener('focus',render);
+root.querySelector('form').onsubmit=e=>{e.preventDefault();render();if(field.value.trim()){field.blur();root.scrollIntoView({block:'start'})}else field.focus()};
+root.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){e.preventDefault();field.value='';field.focus();render();return}
+ if(!['ArrowDown','ArrowUp'].includes(e.key))return;
+ const links=[field,...list.querySelectorAll('a')],i=links.indexOf(document.activeElement);
+ if(i<0||links.length===1)return;
+ e.preventDefault();links[(i+(e.key==='ArrowDown'?1:-1)+links.length)%links.length].focus()
+});
+document.addEventListener('click',e=>{if(!root.contains(e.target))list.replaceChildren()});
+})();
+</script>

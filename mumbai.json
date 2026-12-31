@@ -1,0 +1,617 @@
+[
+  {
+    "d": "Lodha Group",
+    "n": "Lodha Bellevue",
+    "a": "Mahalaxmi",
+    "b": "3 & 4 BHK",
+    "reg": "P51900046567, P51900046594",
+    "sources": [
+      "https://www.lodhagroup.com/projects/residential-property-in-mumbai/lodha-bellevue-mahalaxmi"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Lodha Group",
+    "n": "Lodha Vero",
+    "a": "Matunga",
+    "b": "3 & 4 BHK",
+    "date": "2027",
+    "reg": "P51900052415",
+    "sources": [
+      "https://www.lodhagroup.com/projects/residential-property-in-matunga/lodha-vero"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Lodha Group",
+    "n": "Lodha Acenza",
+    "a": "Andheri East",
+    "b": "3 & 4 BHK",
+    "reg": "P51800048862, P51800052417",
+    "sources": [
+      "https://www.lodhagroup.com/projects/residential-property-in-andheri/lodha-acenza"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Lodha Group",
+    "n": "Lodha Riservo",
+    "a": "Vikhroli",
+    "b": "3 BHK",
+    "date": "2029",
+    "reg": "P51800053072, P51800053253, P51800054375, P51800078490",
+    "sources": [
+      "https://www.lodhagroup.com/projects/residential-property-in-mumbai/lodha-riservo-vikhroli"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Lodha Group",
+    "n": "Lodha Altus",
+    "a": "Borivali",
+    "b": "3 & 4 BHK",
+    "reg": "P51800077358",
+    "sources": [
+      "https://www.lodhagroup.com/projects/residential-property-in-borivali/lodha-altus"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Lodha Group",
+    "n": "Lodha Divino",
+    "a": "Matunga",
+    "b": "2 & 3 & 4 BHK",
+    "date": "2027",
+    "reg": "P51900051742, PR1170002602837",
+    "sources": [
+      "https://www.lodhagroup.com/projects/residential-property-in-matunga/lodha-divino"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Lodha Group",
+    "n": "Lodha Sea Face",
+    "a": "Worli",
+    "b": "5 & 6 BHK",
+    "reg": "P51900053592",
+    "sources": [
+      "https://www.lodhagroup.com/projects/residential-property-in-mumbai/lodha-sea-face",
+      "https://www.squareyards.com/mumbai-residential-property/lodha-sea-face/237181/project"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Oberoi Realty",
+    "n": "Oberoi Elysian",
+    "a": "Goregaon East",
+    "b": "3 & 4 BHK",
+    "reg": "P51800050677",
+    "sources": [
+      "https://www.magicbricks.com/oberoi-elysian-goregaon-east-mumbai-pdpid-4d4235323239323731"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Oberoi Realty",
+    "n": "Oberoi Sky City – Tower H",
+    "a": "Borivali East",
+    "b": "3 BHK",
+    "date": "Jun 2030",
+    "reg": "PR1180002502390",
+    "sources": [
+      "https://www.squareyards.com/mumbai-residential-property/oberoi-sky-city/8371/project/rera/pr1180002502390",
+      "https://www.youtube.com/watch?v=XvK4KJJGD-A"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Avenue Eleven",
+    "a": "Mahalaxmi",
+    "b": "4 BHK",
+    "date": "Dec 2028",
+    "reg": "P51900005216",
+    "sources": [
+      "https://www.godrejproperties.com/mumbai/residential/godrej-avenue-eleven/landingpage"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Nurture",
+    "a": "Bhandup",
+    "b": "2 & 3 BHK",
+    "date": "Mar 2031",
+    "reg": "P51800077080, P51800077085",
+    "sources": [
+      "https://www.godrejproperties.com/mumbai/residential/godrej-nurture"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Skyshore",
+    "a": "Versova, Andheri West",
+    "b": "3 & 4 BHK",
+    "date": "Feb 2030 developer target · Dec 2031 RERA",
+    "reg": "PM1180002500076",
+    "sources": [
+      "https://www.godrejproperties.com/freedom-campaign/projects/godrej-skyshore/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Horizon",
+    "a": "Wadala West",
+    "b": "2 & 3 BHK",
+    "reg": "P51900034851, P51900049757, P51900078358",
+    "sources": [
+      "https://www.godrejproperties.com/freedom-campaign/projects/godrej-horizon/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Vistas",
+    "a": "Vikhroli",
+    "b": "2 & 3 BHK",
+    "date": "Dec 2029",
+    "reg": "P51800055142",
+    "sources": [
+      "https://www.godrejproperties.com/freedom-campaign/projects/godrej-vistas/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Reserve",
+    "a": "Kandivali East",
+    "b": "3 & 4 BHK",
+    "reg": "P51800054703, P51800079457, P51800055694, P51800054691, P51800054690",
+    "sources": [
+      "https://www.godrejproperties.com/mumbai/residential/godrej-reserve"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Five Gardens",
+    "a": "Matunga",
+    "b": "3 BHK",
+    "date": "Dec 2028",
+    "reg": "P51900048424",
+    "sources": [
+      "https://www.godrejproperties.com/mumbai/residential/godrej-five-gardens"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Bliss",
+    "a": "Kandivali East",
+    "b": "2 & 3 BHK",
+    "date": "Nov 2029",
+    "reg": "P51800051172",
+    "sources": [
+      "https://www.godrejproperties.com/mumbai/residential/godrej-bliss"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Godrej Properties",
+    "n": "Godrej Sky Terraces",
+    "a": "Chembur",
+    "b": "3 & 4 BHK",
+    "date": "Jun 2029",
+    "reg": "P51800053882",
+    "sources": [
+      "https://www.godrejproperties.com/mumbai/residential/godrej-sky-terraces"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Hiranandani Group",
+    "n": "Hiranandani Empress Hill",
+    "a": "Hiranandani Gardens, Powai",
+    "b": "3 & 4 BHK",
+    "reg": "P51800052633",
+    "sources": [
+      "https://www.hiranandanicommunities.com/projects/powai/hiranandani-gardens/empress-hill-3-4-bhk-apartments"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "L&T Realty",
+    "n": "L&T Elixir Reserve",
+    "a": "Powai",
+    "b": "2 & 3 & 4 BHK",
+    "reg": "P51800033618, P51800033984, P51800034053, P51800055488, P51800055625, P51800055830, P51800055987, PR1180002500072",
+    "sources": [
+      "https://www.lntrealty.com/residences/luxury-2-3-4-bhk-flats-in-elixir-reserve-powai-mumbai/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "L&T Realty",
+    "n": "L&T Ahana",
+    "a": "Malad East",
+    "b": "2 & 3 & 4 BHK",
+    "reg": "PM1180002600813, PM1180002600814",
+    "sources": [
+      "https://www.lntrealty.com/residences/ahana-2-3-4-bhk-flats-in-malad/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "L&T Realty",
+    "n": "L&T The Gateway",
+    "a": "Sewri, Parel Extension",
+    "b": "3 & 4 & 4.5 BHK",
+    "reg": "P51900054969",
+    "sources": [
+      "https://www.lntrealty.com/residences/the-gateway-3-4-bhk-flats-in-sewri/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "L&T Realty",
+    "n": "L&T Island Cove",
+    "a": "Mahim",
+    "b": "2 & 3 BHK",
+    "reg": "P51900046369, P51900080584, PR1170002500784",
+    "sources": [
+      "https://www.lntrealty.com/residences/luxury-2-3-bhk-flats-in-island-cove-mahim-mumbai/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Kalpataru Limited",
+    "n": "Kalpataru Azuro",
+    "a": "Nepean Sea Road",
+    "b": "4 & 5 BHK",
+    "reg": "P51900045295",
+    "sources": [
+      "https://www.kalpataru.com/mumbai/kalpataru-azuro"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Kalpataru Limited",
+    "n": "Kalpataru Verbina",
+    "a": "Jogeshwari–Vikhroli Link Road",
+    "b": "3.5 BHK",
+    "reg": "PR1180002501787",
+    "sources": [
+      "https://www.kalpataru.com/mumbai/kalpataru-verbina"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Kalpataru Limited",
+    "n": "Kalpataru Advay",
+    "a": "Borivali West",
+    "b": "2 & 3 & 4 BHK",
+    "reg": "P51800077381",
+    "sources": [
+      "https://www.kalpataru.com/mumbai/kalpataru-advay"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Kalpataru Limited",
+    "n": "Kalpataru Vian",
+    "a": "Lokhandwala, Andheri West",
+    "b": "3 & 4 & 4.5 BHK",
+    "reg": "PR1180002600863",
+    "sources": [
+      "https://www.kalpataru.com/mumbai/kalpataru-vian"
+    ],
+    "status": "New launch"
+  },
+  {
+    "d": "Kalpataru Limited",
+    "n": "Kalpataru Privé",
+    "a": "Altamount Road",
+    "b": "4 & 5 BHK",
+    "reg": "P51900047321",
+    "sources": [
+      "https://www.kalpataru.com/mumbai/kalpataru-prive"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Kalpataru Limited",
+    "n": "Kalpataru Amare",
+    "a": "Juhu",
+    "b": "3 & 4 BHK",
+    "reg": "P51800056013",
+    "sources": [
+      "https://www.kalpataru.com/mumbai/kalpataru-amare"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee Vista Bay",
+    "a": "Parel Extension",
+    "b": "2 & 3 BHK",
+    "reg": "PR1170002501979",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/vista-bay-parel-extension/"
+    ],
+    "status": "New launch"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee Stella",
+    "a": "Bandra East",
+    "b": "2 & 3 BHK",
+    "reg": "P51800053988",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/rustomjee-stella-bandra/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee Cliff Tower",
+    "a": "Mount Mary, Bandra West",
+    "b": "4 & 5 BHK",
+    "reg": "P51800080156",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/rustomjee-cliff-tower/"
+    ],
+    "status": "New launch"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee The Panorama",
+    "a": "Pali Hill, Bandra West",
+    "b": "4 BHK",
+    "reg": "P51800054920",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/rustomjee-panorama/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee Ozone Skye",
+    "a": "Goregaon West",
+    "b": "2 & 3 BHK",
+    "reg": "PR1180002601227",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/ozone-skye-goregaon-west/"
+    ],
+    "status": "New launch"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee Crescent",
+    "a": "Pali Hill, Bandra West",
+    "b": "3 & 4 BHK",
+    "reg": "P51800080217",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/rustomjee-crescent/"
+    ],
+    "status": "New launch"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee Balmoral Golf Links",
+    "a": "Chembur",
+    "b": "4 & 5 BHK",
+    "reg": "P51800080624, PR1180002502115, P51800080027",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/rustomjee-balmoral-golflinks/"
+    ],
+    "status": "New launch"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee Ocean Vista",
+    "a": "Versova",
+    "b": "4 & 5 BHK",
+    "reg": "P51800076673",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/rustomjee-ocean-vista/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Rustomjee",
+    "n": "Rustomjee 180 Bayview",
+    "a": "Matunga West",
+    "b": "2 & 3 & 4 BHK",
+    "reg": "P51900066547, P51900066548",
+    "sources": [
+      "https://www.rustomjee.com/projects/residential/rustomjee-180-bayview/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Shapoorji Pallonji Real Estate",
+    "n": "Shapoorji Pallonji Nine Arcs",
+    "a": "Santacruz East",
+    "b": "2 & 3 BHK",
+    "reg": "PR1180002502933",
+    "sources": [
+      "https://shapoorjirealestate.com/residential/nine-arcs"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Shapoorji Pallonji Real Estate",
+    "n": "Shapoorji Pallonji BKC 9",
+    "a": "Bandra East",
+    "b": "2 & 3 BHK",
+    "reg": "P51800054573",
+    "sources": [
+      "https://shapoorjirealestate.com/residential/bkc-9"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Shapoorji Pallonji Real Estate",
+    "n": "Shapoorji Pallonji One Hills",
+    "a": "Kandivali East",
+    "b": "3 & 4 BHK",
+    "reg": "PM1181012503066, PM1181012503072",
+    "sources": [
+      "https://shapoorjirealestate.com/residential/one-hills/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Birla Estates",
+    "n": "Birla Anayu",
+    "a": "Malabar Hill",
+    "b": "4 BHK",
+    "date": "Mar 2029",
+    "reg": "P51900077140",
+    "sources": [
+      "https://www.birlaestates.com/birla-anayu/",
+      "https://www.jllhomes.co.in/apartments-new/mumbai/birla-anayu"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Birla Estates",
+    "n": "Silas at Birla Niyaara",
+    "a": "Worli",
+    "b": "4 & 5 BHK",
+    "reg": "P51900031916, P51900054455",
+    "sources": [
+      "https://www.birlaestates.com/birla-niyaara-worli/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Prestige Group",
+    "n": "Prestige Nautilus",
+    "a": "Worli",
+    "b": "3 & 4 & 5 BHK",
+    "date": "Oct 2032",
+    "reg": "P51900009720",
+    "sources": [
+      "https://reradata.in/maharashtra/projects/P51900009720/prestige-nautilus-ward-gsouth",
+      "https://www.prestigeconstructions.com/residential-projects/mumbai/prestige-nautilus"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Prestige Group",
+    "n": "Prestige Ocean Towers",
+    "a": "Charni Road, Girgaon",
+    "b": "4 & 5 BHK",
+    "reg": "P51900053993",
+    "sources": [
+      "https://prestigeltd.in/ocean-towers/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "Prestige Group",
+    "n": "Bellanza at The Prestige City",
+    "a": "Mulund West",
+    "b": "2 & 3 BHK",
+    "date": "2027 by phase",
+    "reg": "P51800045339, P51800046488",
+    "sources": [
+      "https://www.bangaloreprop.com/prestige-bellanza"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Runwal Realty",
+    "n": "Runwal Malabar",
+    "a": "Malabar Hill",
+    "b": "On request",
+    "reg": "PR1170002502441",
+    "sources": [
+      "https://runwalrealty.com/our-project/residential-ongoing/runwal-malabar-an-address-for-the-citys-most-powerful/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Runwal Realty",
+    "n": "Runwal Auris",
+    "a": "Malad West",
+    "b": "3 & 4 BHK",
+    "reg": "P51800055792",
+    "sources": [
+      "https://runwalrealty.com/our-project/residential-ongoing/runwal-auris/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Runwal Realty",
+    "n": "Runwal Raaya",
+    "a": "Worli",
+    "b": "3 & 4 & 5 BHK",
+    "reg": "P51900080218, P51900080252",
+    "sources": [
+      "https://runwalrealty.com/our-project/residential-ongoing/runwal-raaya-where-royalty-resides-in-the-heart-of-worli/"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "Runwal Realty",
+    "n": "Runwal Sanctuary",
+    "a": "Mulund West",
+    "b": "2 & 2.5 & 3 BHK",
+    "reg": "P51800032538",
+    "sources": [
+      "https://runwalrealty.com/our-project/residential-ongoing/runwal-sanctuary/",
+      "https://www.squareyards.com/mumbai-residential-property/runwal-the-sanctuary/101813/project"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "K Raheja Corp",
+    "n": "Raheja Amaltis",
+    "a": "Sion",
+    "b": "3 & 3.5 & 4 BHK",
+    "reg": "P51900054129, P51900054152",
+    "sources": [
+      "https://www.krahejacorphomes.com/project/raheja-amaltis/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "K Raheja Corp",
+    "n": "Raheja Antares",
+    "a": "Kanjurmarg",
+    "b": "3 BHK",
+    "reg": "P51800077483, P51800079836",
+    "sources": [
+      "https://www.krahejacorphomes.com/project/raheja-antares/"
+    ],
+    "status": "Under construction"
+  },
+  {
+    "d": "K Raheja Corp",
+    "n": "Raheja Modern Vivarea – South Tower",
+    "a": "Mahalaxmi",
+    "b": "3 & 4 BHK",
+    "reg": "P51900034288",
+    "sources": [
+      "https://www.krahejacorphomes.com/project/modern-vivarea/",
+      "https://reradata.in/maharashtra/projects/P51900034288/raheja-modern-vivarea-south-tower-ward-e"
+    ],
+    "status": "Ongoing"
+  },
+  {
+    "d": "K Raheja Corp",
+    "n": "Raheja Maestro",
+    "a": "Juhu",
+    "b": "4 BHK",
+    "reg": "P51800051079",
+    "sources": [
+      "https://www.krahejacorphomes.com/project/maestro/",
+      "https://reradata.in/maharashtra/projects/P51800051079/maestro-andheri"
+    ],
+    "status": "Ongoing"
+  }
+]

@@ -1,0 +1,747 @@
+{
+  "P51900046567": {
+    "name": "Lodha Bellevue",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-mahalaxmi-bellevue/165090/project/rera/p51900046567",
+    "Registered area": "6,361.33 m²",
+    "Registered buildings": "1",
+    "Floors": "59",
+    "Habitable floors": "57",
+    "Sanctioned apartments": "360",
+    "Closed parking spaces": "605"
+  },
+  "P51900046594": {
+    "name": "Bellevue Tower - 3",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-mahalaxmi-bellevue/165090/project/rera/p51900046594",
+    "Registered area": "2,908.03 m²",
+    "Registered buildings": "1",
+    "Floors": "38",
+    "Sanctioned apartments": "231"
+  },
+  "P51900052415": {
+    "name": "Lodha Matunga",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-vero/232786/project/rera/p51900052415",
+    "Registered area": "4,847.96 m²",
+    "Registered buildings": "1",
+    "Floors": "35",
+    "Habitable floors": "33",
+    "Sanctioned apartments": "58"
+  },
+  "P51800048862": {
+    "name": "Acenza Tower A and B",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-acenza/216092/project/rera/p51800048862",
+    "Registered area": "3,723.0 m²",
+    "Registered buildings": "2",
+    "Floors": "Wing A · 16 / Wing B · 16",
+    "Sanctioned apartments": "Wing A · 56 / Wing B · 63"
+  },
+  "P51800052417": {
+    "name": "Acenza Tower C",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-acenza/216092/project/rera/p51800052417",
+    "Registered area": "2,664.75 m²",
+    "Registered buildings": "1",
+    "Floors": "16",
+    "Sanctioned apartments": "67"
+  },
+  "P51800053072": {
+    "name": "Vikhroli ASPI Project 1",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-riservo/234355/project/rera/p51800053072",
+    "Registered area": "3,241.67 m²",
+    "Registered buildings": "1",
+    "Floors": "38",
+    "Sanctioned apartments": "134",
+    "Closed parking spaces": "264"
+  },
+  "P51800053253": {
+    "name": "Vikhroli ASPI Project 3",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-riservo/234355/project/rera/p51800053253",
+    "Registered area": "3,241.67 m²",
+    "Registered buildings": "1",
+    "Floors": "38",
+    "Sanctioned apartments": "137",
+    "Closed parking spaces": "264"
+  },
+  "P51800054375": {
+    "name": "Vikhroli ASPI Project 2",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-riservo/234355/project/rera/p51800054375",
+    "Registered area": "1,482.37 m²",
+    "Registered buildings": "1",
+    "Floors": "24",
+    "Sanctioned apartments": "77",
+    "Closed parking spaces": "86"
+  },
+  "P51800078490": {
+    "name": "Vikhroli ASPI Project 4",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-riservo/234355/project/rera/p51800078490",
+    "Registered area": "1,161.86 m²",
+    "Registered buildings": "1",
+    "Floors": "35",
+    "Sanctioned apartments": "135",
+    "Closed parking spaces": "78"
+  },
+  "P51800077358": {
+    "name": "Altus",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-altus/308451/project/rera/p51800077358",
+    "Registered area": "6,099.0 m²",
+    "Registered buildings": "1"
+  },
+  "P51900051742": {
+    "name": "Bellissimo Matunga-Tower 2",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-divino/217714/project/rera/p51900051742",
+    "Registered area": "6,350.0 m²",
+    "Registered buildings": "1",
+    "Floors": "39",
+    "Sanctioned apartments": "116"
+  },
+  "PR1170002602837": {
+    "name": "Bellissimo Matunga-Tower 6",
+    "source": "https://reradata.in/maharashtra/projects/PR1170002602837/bellissimo-matunga-tower-6-ward-fnorth",
+    "Buildings / wings": "1",
+    "Registered units": "45"
+  },
+  "P51900053592": {
+    "name": "Sea Face",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lodha-sea-face/237181/project/rera/p51900053592",
+    "Registered area": "6,032.81 m²",
+    "Registered buildings": "1",
+    "Floors": "39",
+    "Sanctioned apartments": "29"
+  },
+  "P51800050677": {
+    "name": "Elysian Tower C, D, E",
+    "source": "https://www.squareyards.com/mumbai-residential-property/oberoi-elysian-tower-a/103223/project/rera/p51800050677",
+    "Registered area": "2,09,076.4 m²",
+    "Registered buildings": "3",
+    "Registered units": "590",
+    "registry": "https://reradata.in/maharashtra/projects/P51800050677/elysian-tower-c-d-e-borivali"
+  },
+  "PR1180002502390": {
+    "name": "Sky City Tower H",
+    "source": "https://www.squareyards.com/mumbai-residential-property/oberoi-sky-city/8371/project/rera/pr1180002502390",
+    "Registered area": "1,01,972.7 m²",
+    "Registered buildings": "1",
+    "Registered units": "783",
+    "registry": "https://reradata.in/maharashtra/projects/PR1180002502390/sky-city-tower-h-borivali"
+  },
+  "P51900005216": {
+    "name": "Godrej Avenue Eleven - Tower A",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-one-mahalaxmi/230019/project/rera/p51900005216",
+    "Registered area": "8,430.85 m²",
+    "Registered buildings": "1",
+    "Floors": "78",
+    "Habitable floors": "59",
+    "Sanctioned apartments": "227",
+    "Closed parking spaces": "656"
+  },
+  "P51800077080": {
+    "name": "Godrej Nurture - Tower 2",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-nurture-mumbai/306678/project/rera/p51800077080",
+    "Registered area": "1,145.0 m²",
+    "Registered buildings": "1",
+    "Floors": "45",
+    "Habitable floors": "44",
+    "Sanctioned apartments": "303",
+    "Closed parking spaces": "304"
+  },
+  "P51800077085": {
+    "name": "Godrej Nurture - Tower 3",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-nurture-mumbai/306678/project/rera/p51800077085",
+    "Registered area": "955.0 m²",
+    "Registered buildings": "1",
+    "Floors": "44",
+    "Sanctioned apartments": "313",
+    "Closed parking spaces": "199"
+  },
+  "PM1180002500076": {
+    "name": "Godrej Skyshore",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-skyshore/339241/project/rera/pm1180002500076",
+    "Registered area": "8,047.9 m²",
+    "Registered buildings": "2",
+    "Floors": "A · 31 / B · 30",
+    "Sanctioned apartments": "A · 68 / B · 67"
+  },
+  "P51900034851": {
+    "name": "Godrej Horizon Phase I",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-horizon-wadala/147340/project/rera/p51900034851",
+    "Registered area": "16,434.18 m²",
+    "Registered buildings": "2",
+    "Floors": "Tower 1 - Wing A · 47 / Tower 1 - Wing B · 47",
+    "Habitable floors": "Tower 1 - Wing A · 44 / Tower 1 - Wing B · 44",
+    "Sanctioned apartments": "Tower 1 - Wing A · 200 / Tower 1 - Wing B · 200"
+  },
+  "P51900049757": {
+    "name": "Godrej Horizon Phase II",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-horizon-wadala/147340/project/rera/p51900049757",
+    "Registered area": "1,893.0 m²",
+    "Registered buildings": "2",
+    "Floors": "Tower 2 Wing- A · 47 / Tower 2 Wing- B · 47",
+    "Habitable floors": "Tower 2 Wing- A · 44 / Tower 2 Wing- B · 44",
+    "Sanctioned apartments": "Tower 2 Wing- A · 157 / Tower 2 Wing- B · 195"
+  },
+  "P51900078358": {
+    "name": "Godrej Horizon Phase III",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-horizon-wadala/147340/project/rera/p51900078358",
+    "Registered area": "2,479.72 m²",
+    "Registered buildings": "2",
+    "Floors": "Tower-3 Wing B · 42 / Tower-3 Wing A · 42",
+    "Habitable floors": "Tower-3 Wing B · 40 / Tower-3 Wing A · 40",
+    "Sanctioned apartments": "Tower-3 Wing B · 181 / Tower-3 Wing A · 181",
+    "Closed parking spaces": "Tower-3 Wing B · 268 / Tower-3 Wing A · 268"
+  },
+  "P51800055142": {
+    "name": "Godrej Vistas",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-vistas/245765/project/rera/p51800055142",
+    "Registered area": "7,763.0 m²",
+    "Registered buildings": "4",
+    "Floors": "TOWER C1 · 38 / TOWER C2 · 38",
+    "Habitable floors": "TOWER C1 · 31 / TOWER C2 · 31",
+    "Sanctioned apartments": "TOWER C1 · 182 / TOWER C2 · 200",
+    "Closed parking spaces": "TOWER C1 · 335 / TOWER C2 · 310"
+  },
+  "P51800054703": {
+    "name": "Godrej Reserve Wing 1",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-reserve-kandivali/243614/project/rera/p51800054703",
+    "Registered area": "1,701.29 m²",
+    "Registered buildings": "1",
+    "Floors": "54",
+    "Habitable floors": "51",
+    "Sanctioned apartments": "269",
+    "Closed parking spaces": "730"
+  },
+  "P51800079457": {
+    "name": "Godrej Reserve Wing 2",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-reserve-kandivali/243614/project/rera/p51800079457",
+    "Registered area": "15,983.75 m²",
+    "Registered buildings": "2",
+    "Floors": "Wing 2 · 52 / Commercial · 2",
+    "Habitable floors": "Wing 2 · 51 / Commercial · 2",
+    "Sanctioned apartments": "Wing 2 · 263 / Commercial · 45",
+    "Closed parking spaces": "Wing 2 · 579 / Commercial · 65"
+  },
+  "P51800055694": {
+    "name": "Godrej Reserve Wing 3",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-reserve-kandivali/243614/project/rera/p51800055694",
+    "Registered area": "1,356.58 m²",
+    "Registered buildings": "1",
+    "Floors": "53",
+    "Habitable floors": "50",
+    "Sanctioned apartments": "371",
+    "Closed parking spaces": "601"
+  },
+  "P51800054691": {
+    "name": "Godrej Reserve Wing 4",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-reserve-kandivali/243614/project/rera/p51800054691",
+    "Registered area": "1,356.58 m²",
+    "Registered buildings": "1",
+    "Floors": "53",
+    "Habitable floors": "51",
+    "Sanctioned apartments": "371",
+    "Closed parking spaces": "601"
+  },
+  "P51800054690": {
+    "name": "Godrej Reserve Wing 5",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-reserve-kandivali/243614/project/rera/p51800054690",
+    "Registered area": "1,522.84 m²",
+    "Registered buildings": "1",
+    "Floors": "54",
+    "Habitable floors": "52",
+    "Sanctioned apartments": "364",
+    "Closed parking spaces": "593"
+  },
+  "P51900048424": {
+    "name": "Godrej Five Gardens",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-five-gardens/216193/project/rera/p51900048424",
+    "Registered area": "5,634.68 m²",
+    "Registered buildings": "1",
+    "Floors": "34",
+    "Habitable floors": "30",
+    "Sanctioned apartments": "76",
+    "Closed parking spaces": "277"
+  },
+  "P51800051172": {
+    "name": "Godrej Bliss",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-bliss-kandivali/224121/project/rera/p51800051172",
+    "Registered area": "3,631.49 m²",
+    "Registered buildings": "2",
+    "Floors": "Wing E · 48 / Wing F · 48",
+    "Habitable floors": "Wing E · 33 / Wing F · 39",
+    "Sanctioned apartments": "Wing E · 224 / Wing F · 276",
+    "Closed parking spaces": "Wing E · 234 / Wing F · 290"
+  },
+  "P51800053882": {
+    "name": "Godrej Sky Terraces",
+    "source": "https://www.squareyards.com/mumbai-residential-property/godrej-sky-terraces/237338/project/rera/p51800053882",
+    "Registered area": "4,265.5 m²",
+    "Registered buildings": "1",
+    "Floors": "23",
+    "Habitable floors": "21",
+    "Sanctioned apartments": "76"
+  },
+  "P51800052633": {
+    "name": "EMPRESS HILL A B C and D Wings",
+    "source": "https://www.squareyards.com/mumbai-residential-property/hiranandani-empress-hill/231862/project/rera/p51800052633",
+    "Registered area": "3,095.76 m²",
+    "Floors": "26",
+    "Habitable floors": "22",
+    "Sanctioned apartments": "359",
+    "Closed parking spaces": "817"
+  },
+  "P51800033618": {
+    "name": "ATTHIS at L and T Realty Elixir Reserve",
+    "source": "https://reradata.in/maharashtra/projects/P51800033618/atthis-at-l-and-t-realty-elixir-reserve-kurla",
+    "Registered area": "10,747 sq ft",
+    "Buildings / wings": "1",
+    "Registered units": "190"
+  },
+  "P51800033984": {
+    "name": "IORA at L and T Realty Elixir Reserve",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-elixir-reserve/141429/project/rera/p51800033984",
+    "Registered area": "1,007.46 m²",
+    "Registered buildings": "1",
+    "Floors": "32",
+    "Habitable floors": "26",
+    "Sanctioned apartments": "173",
+    "Closed parking spaces": "321"
+  },
+  "P51800034053": {
+    "name": "CAFER at L and T Realty Elixir Reserve",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-elixir-reserve/141429/project/rera/p51800034053",
+    "Registered area": "928.43 m²",
+    "Registered buildings": "1"
+  },
+  "P51800055488": {
+    "name": "DOVE at L and T Realty Elixir Reserve",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-elixir-reserve/141429/project/rera/p51800055488",
+    "Registered area": "929.61 m²",
+    "Registered buildings": "1",
+    "Floors": "31",
+    "Habitable floors": "26",
+    "Sanctioned apartments": "139",
+    "Closed parking spaces": "300"
+  },
+  "P51800055625": {
+    "name": "PRINIA at L and T Realty Elixir Reserve",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-elixir-reserve/141429/project/rera/p51800055625",
+    "Registered area": "989.78 m²",
+    "Registered buildings": "1",
+    "Floors": "31",
+    "Habitable floors": "26",
+    "Sanctioned apartments": "133",
+    "Closed parking spaces": "277"
+  },
+  "P51800055830": {
+    "name": "IBIS at L and T Realty Elixir Reserve",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-elixir-reserve/141429/project/rera/p51800055830",
+    "Registered area": "824.86 m²",
+    "Registered buildings": "1",
+    "Floors": "30",
+    "Habitable floors": "25",
+    "Sanctioned apartments": "250",
+    "Closed parking spaces": "144"
+  },
+  "P51800055987": {
+    "name": "CYGNUS at L and T Realty Elixir Reserve",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-elixir-reserve/141429/project/rera/p51800055987",
+    "Registered area": "989.96 m²",
+    "Registered buildings": "1",
+    "Floors": "31",
+    "Habitable floors": "26",
+    "Sanctioned apartments": "121",
+    "Closed parking spaces": "277"
+  },
+  "PR1180002500072": {
+    "name": "BARBET at L and T Realty Elixir Reserve",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-elixir-reserve/141429/project/rera/pr1180002500072",
+    "Registered buildings": "1"
+  },
+  "PM1180002600813": {
+    "name": "L&T Realty Ahana Tower A",
+    "source": "https://reradata.in/maharashtra/projects/PM1180002600813/l-t-realty-ahana-tower-a-borivali",
+    "Buildings / wings": "1",
+    "Registered units": "468"
+  },
+  "PM1180002600814": {
+    "name": "L&T Realty Ahana Tower B",
+    "source": "https://reradata.in/maharashtra/projects/PM1180002600814/l-t-realty-ahana-tower-b-borivali",
+    "Buildings / wings": "1",
+    "Registered units": "97"
+  },
+  "P51900054969": {
+    "name": "The Gateway",
+    "source": "https://www.squareyards.com/mumbai-residential-property/l-and-t-the-gateway/245720/project/rera/p51900054969",
+    "Registered area": "8,774.42 m²",
+    "Registered buildings": "2",
+    "Floors": "Tower A · 63 / Tower B · 63",
+    "Habitable floors": "Tower A · 54 / Tower B · 54",
+    "Sanctioned apartments": "Tower A · 183 / Tower B · 176",
+    "Closed parking spaces": "Tower A · 664 / Tower B · 663"
+  },
+  "P51900046369": {
+    "name": "Island Cove",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-island-cove/171105/project/rera/p51900046369",
+    "Registered area": "6,368.3 m²",
+    "Registered buildings": "2",
+    "Floors": "Sale Building Tower 1 · 40 / Sale Building Tower 2 · 40",
+    "Habitable floors": "Sale Building Tower 1 · 34 / Sale Building Tower 2 · 34",
+    "Sanctioned apartments": "Sale Building Tower 1 · 276 / Sale Building Tower 2 · 247",
+    "Closed parking spaces": "Sale Building Tower 1 · 396 / Sale Building Tower 2 · 452"
+  },
+  "P51900080584": {
+    "name": "Island Cove Tower 3",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-island-cove/171105/project/rera/p51900080584",
+    "Registered area": "1,096.37 m²",
+    "Registered buildings": "1",
+    "Floors": "45",
+    "Habitable floors": "34",
+    "Sanctioned apartments": "134",
+    "Closed parking spaces": "198"
+  },
+  "PR1170002500784": {
+    "name": "Island Cove Tower 4",
+    "source": "https://www.squareyards.com/mumbai-residential-property/lnt-island-cove/171105/project/rera/pr1170002500784",
+    "Registered area": "25,575.58 m²",
+    "Registered buildings": "1",
+    "Floors": "40",
+    "Habitable floors": "34",
+    "Sanctioned apartments": "256"
+  },
+  "P51900045295": {
+    "name": "Kalpataru Azuro",
+    "source": "https://www.squareyards.com/mumbai-residential-property/kalpataru-azuro/175958/project/rera/p51900045295",
+    "Registered area": "1,008.32 m²",
+    "Registered buildings": "1",
+    "Floors": "32",
+    "Habitable floors": "16",
+    "Sanctioned apartments": "14",
+    "Closed parking spaces": "49"
+  },
+  "PR1180002501787": {
+    "name": "Kalpataru Verbina",
+    "source": "https://www.squareyards.com/mumbai-residential-property/kalpataru-solace/342577/project/rera/pr1180002501787",
+    "Registered area": "1,253.3 m²",
+    "Registered buildings": "1",
+    "Floors": "15",
+    "Habitable floors": "9",
+    "Sanctioned apartments": "18",
+    "Closed parking spaces": "56"
+  },
+  "P51800077381": {
+    "name": "Kalpataru Advay",
+    "source": "https://www.squareyards.com/mumbai-residential-property/kalpataru-advay/307604/project/rera/p51800077381",
+    "Registered area": "23,828.5 m²",
+    "Registered buildings": "3",
+    "Registered units": "776",
+    "registry": "https://reradata.in/maharashtra/projects/P51800077381/kalpataru-advay-borivali"
+  },
+  "PR1180002600863": {
+    "name": "Kalpataru Hrushikesh",
+    "source": "https://reradata.in/maharashtra/projects/PR1180002600863/kalpataru-hrushikesh-andheri",
+    "Registered area": "176,910 sq ft",
+    "Buildings / wings": "4",
+    "Registered units": "343"
+  },
+  "P51900047321": {
+    "name": "Kalpataru Prive",
+    "source": "https://www.squareyards.com/mumbai-residential-property/kalpataru-prive/189494/project/rera/p51900047321",
+    "Registered area": "1,509.18 m²",
+    "Registered buildings": "1",
+    "Floors": "37",
+    "Habitable floors": "20",
+    "Sanctioned apartments": "17",
+    "Closed parking spaces": "60"
+  },
+  "P51800056013": {
+    "name": "Kalpataru Amare",
+    "source": "https://www.squareyards.com/mumbai-residential-property/kalpataru-amare/247887/project/rera/p51800056013",
+    "Registered area": "1,936.73 m²",
+    "Registered buildings": "1",
+    "Registered units": "111",
+    "registry": "https://reradata.in/maharashtra/projects/P51800056013/kalpataru-amare-andheri",
+    "Floors": "21",
+    "Closed parking spaces": "251"
+  },
+  "PR1170002501979": {
+    "name": "Rustomjee Vista Bay",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-vista-bay/342671/project/rera/pr1170002501979",
+    "Registered area": "6,180.04 m²",
+    "Floors": "35"
+  },
+  "P51800053988": {
+    "name": "Rustomjee Stella",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-stella/238974/project/rera/p51800053988",
+    "Registered area": "1,828.57 m²",
+    "Registered buildings": "1",
+    "Floors": "19",
+    "Sanctioned apartments": "89"
+  },
+  "P51800080156": {
+    "name": "Rustomjee Cliff Tower",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-cliff-tower/338939/project/rera/p51800080156",
+    "Registered area": "2,032.62 m²",
+    "Registered buildings": "1",
+    "Floors": "32",
+    "Habitable floors": "26",
+    "Sanctioned apartments": "37",
+    "Closed parking spaces": "134"
+  },
+  "P51800054920": {
+    "name": "THE PANORAMA BY RUSTOMJEE",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-the-panorama/244897/project/rera/p51800054920",
+    "Registered area": "1,719.9 m²",
+    "Registered buildings": "1",
+    "Floors": "19",
+    "Sanctioned apartments": "24",
+    "Closed parking spaces": "89"
+  },
+  "PR1180002601227": {
+    "name": "Rustomjee Ozone Skye",
+    "source": "https://reradata.in/maharashtra/projects/PR1180002601227/rustomjee-ozone-skye-borivali",
+    "Registered area": "87,911 sq ft",
+    "Buildings / wings": "1",
+    "Registered units": "128"
+  },
+  "P51800080217": {
+    "name": "Rustomjee Crescent",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-crescent/339169/project/rera/p51800080217",
+    "Registered area": "4,875.4 m²",
+    "Registered buildings": "2",
+    "Registered units": "160",
+    "registry": "https://reradata.in/maharashtra/projects/P51800080217/rustomjee-crescent-andheri",
+    "Floors": "Wing A · 19 / Wing B · 19"
+  },
+  "P51800080624": {
+    "name": "Rustomjee Balmoral - Wing A",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-balmoral/338346/project/rera/p51800080624",
+    "Registered area": "484.0 m²",
+    "Registered buildings": "1",
+    "Registered units": "36",
+    "registry": "https://reradata.in/maharashtra/projects/P51800080624/rustomjee-balmoral-wing-a-kurla"
+  },
+  "PR1180002502115": {
+    "name": "Rustomjee Balmoral - Wing C",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-balmoral/338346/project/rera/pr1180002502115",
+    "Registered area": "16,895.7 m²",
+    "Registered buildings": "1"
+  },
+  "P51800080027": {
+    "name": "Rustomjee Balmoral - Wing F",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-balmoral/338346/project/rera/p51800080027",
+    "Registered area": "408.0 m²",
+    "Registered buildings": "1"
+  },
+  "P51800076673": {
+    "name": "RUSTOMJEE OCEAN VISTA",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-ocean-vista/251840/project/rera/p51800076673",
+    "Registered area": "2,357.1 m²"
+  },
+  "P51900066547": {
+    "name": "RUSTOMJEE 180 BAYVIEW MATUNGA W - Wing A",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-180-bayview/250349/project/rera/p51900066547",
+    "Registered area": "651.0 m²",
+    "Registered buildings": "1",
+    "Floors": "33",
+    "Sanctioned apartments": "102",
+    "Closed parking spaces": "202"
+  },
+  "P51900066548": {
+    "name": "RUSTOMJEE 180 BAYVIEW MATUNGA W - WING B",
+    "source": "https://www.squareyards.com/mumbai-residential-property/rustomjee-180-bayview/250349/project/rera/p51900066548",
+    "Registered area": "728.0 m²",
+    "Registered buildings": "1",
+    "Floors": "33",
+    "Sanctioned apartments": "131",
+    "Closed parking spaces": "238"
+  },
+  "PR1180002502933": {
+    "name": "NINE ARCS",
+    "source": "https://www.squareyards.com/shapoorji-pallonji-nine-arcs-santacruz-east-mumbai-npd-343763/rera/pr1180002502933",
+    "Registered area": "5,809.6 m²",
+    "Registered buildings": "3",
+    "Floors": "WING A · 19 / WING B · 19 / WING C · 19",
+    "Habitable floors": "WING A · 15 / WING B · 15 / WING C · 15"
+  },
+  "P51800054573": {
+    "name": "BKC 9",
+    "source": "https://www.squareyards.com/mumbai-residential-property/shapoorji-pallonji-bkc-9/243001/project/rera/p51800054573",
+    "Registered area": "1,647.35 m²",
+    "Registered buildings": "1",
+    "Closed parking spaces": "133"
+  },
+  "PM1181012503066": {
+    "name": "NP 1.2 A",
+    "source": "https://www.squareyards.com/shapoorji-pallonji-one-hills-kandivali-east-mumbai-npd-347525/rera/pm1181012503066",
+    "Registered buildings": "1"
+  },
+  "PM1181012503072": {
+    "name": "NP 1.2 B",
+    "source": "https://www.squareyards.com/shapoorji-pallonji-one-hills-kandivali-east-mumbai-npd-347525/rera/pm1181012503072",
+    "Registered buildings": "1"
+  },
+  "P51900077140": {
+    "name": "Birla Anayu",
+    "source": "https://www.squareyards.com/mumbai-residential-property/birla-anayu/311961/project/rera/p51900077140",
+    "Registered area": "776.65 m²",
+    "Registered buildings": "1",
+    "Floors": "20",
+    "Habitable floors": "9",
+    "Sanctioned apartments": "8",
+    "Closed parking spaces": "25"
+  },
+  "P51900031916": {
+    "name": "Birla Niyaara Phase-1",
+    "source": "https://www.squareyards.com/mumbai-residential-property/birla-niyaara/113859/project/rera/p51900031916",
+    "Registered area": "1,373.11 m²",
+    "Registered buildings": "1",
+    "Floors": "87",
+    "Habitable floors": "74",
+    "Sanctioned apartments": "414",
+    "Closed parking spaces": "851"
+  },
+  "P51900054455": {
+    "name": "Birla Niyaara Phase-2",
+    "source": "https://www.squareyards.com/mumbai-residential-property/birla-niyaara/113859/project/rera/p51900054455",
+    "Registered area": "1,873.0 m²",
+    "Registered buildings": "1",
+    "Floors": "48",
+    "Habitable floors": "44",
+    "Sanctioned apartments": "148"
+  },
+  "P51900009720": {
+    "name": "Prestige Nautilus",
+    "source": "https://www.squareyards.com/mumbai-residential-property/prestige-nautilus/8400/project/rera/p51900009720",
+    "Registered area": "7,587.65 m²",
+    "Registered buildings": "3",
+    "Floors": "N1 · 63 / N2 · 63 / N3 · 63",
+    "Habitable floors": "N1 · 36 / N2 · 36 / N3 · 36",
+    "Closed parking spaces": "N1 · 222 / N2 · 276 / N3 · 275"
+  },
+  "P51900053993": {
+    "name": "Prestige Ocean Towers - North",
+    "source": "https://www.squareyards.com/mumbai-residential-property/prestige-ocean-towers/239002/project/rera/p51900053993",
+    "Registered area": "4,116.49 m²",
+    "Registered buildings": "1"
+  },
+  "P51800045339": {
+    "name": "Bellanza Phase 1 - Wing A, B, C at The Prestige City",
+    "source": "https://www.squareyards.com/mumbai-residential-property/the-prestige-city/152232/project/rera/p51800045339",
+    "Registered area": "13,173.0 m²",
+    "Registered buildings": "1",
+    "Floors": "65",
+    "Habitable floors": "52",
+    "Sanctioned apartments": "837",
+    "Closed parking spaces": "1225"
+  },
+  "P51800046488": {
+    "name": "Bellanza Phase 2 - Wing D, E, F at The Prestige City",
+    "source": "https://www.squareyards.com/mumbai-residential-property/the-prestige-city/152232/project/rera/p51800046488",
+    "Registered area": "13,173.0 m²",
+    "Registered buildings": "1",
+    "Floors": "65",
+    "Habitable floors": "53",
+    "Sanctioned apartments": "799",
+    "Closed parking spaces": "1225"
+  },
+  "PR1170002502441": {
+    "name": "Runwal Malabar",
+    "source": "https://www.squareyards.com/mumbai-residential-property/runwal-malabar/343428/project/rera/pr1170002502441",
+    "Registered area": "1,042.85 m²",
+    "Registered buildings": "1",
+    "Floors": "34",
+    "Habitable floors": "19",
+    "Sanctioned apartments": "10"
+  },
+  "P51800055792": {
+    "name": "AURIS SERENITY TOWER 4 RESIDENTIAL",
+    "source": "https://www.squareyards.com/mumbai-residential-property/sheth-auris-serenity-tower-4/247198/project/rera/p51800055792",
+    "Registered area": "1,223.71 m²",
+    "Registered buildings": "1"
+  },
+  "P51900080218": {
+    "name": "RUNWAL RAAYA - TOWER 2",
+    "source": "https://www.squareyards.com/mumbai-residential-property/runwal-raaya/340004/project/rera/p51900080218",
+    "Registered area": "1,252.79 m²",
+    "Registered buildings": "1",
+    "Floors": "58",
+    "Habitable floors": "49",
+    "Sanctioned apartments": "226",
+    "Closed parking spaces": "279"
+  },
+  "P51900080252": {
+    "name": "RUNWAL RAAYA - TOWER 1",
+    "source": "https://www.squareyards.com/mumbai-residential-property/runwal-raaya/340004/project/rera/p51900080252",
+    "Registered area": "7,526.8 m²",
+    "Registered buildings": "1",
+    "Floors": "51",
+    "Habitable floors": "42",
+    "Sanctioned apartments": "193",
+    "Closed parking spaces": "244"
+  },
+  "P51800032538": {
+    "name": "THE SANCTUARY - TOWER 2",
+    "source": "https://www.squareyards.com/mumbai-residential-property/runwal-the-sanctuary/101813/project/rera/p51800032538",
+    "Registered area": "699.16 m²",
+    "Registered buildings": "1",
+    "Floors": "52",
+    "Sanctioned apartments": "264",
+    "Closed parking spaces": "277"
+  },
+  "P51900054129": {
+    "name": "RAHEJA AMALTIS - WING A",
+    "source": "https://www.squareyards.com/mumbai-residential-property/k-raheja-amaltis/239208/project/rera/p51900054129",
+    "Registered area": "2,900.0 m²",
+    "Registered buildings": "1",
+    "Floors": "22",
+    "Habitable floors": "17",
+    "Sanctioned apartments": "63",
+    "Closed parking spaces": "125"
+  },
+  "P51900054152": {
+    "name": "RAHEJA AMALTIS - WING B",
+    "source": "https://www.squareyards.com/mumbai-residential-property/k-raheja-amaltis/239208/project/rera/p51900054152",
+    "Registered area": "2,933.59 m²",
+    "Registered buildings": "1",
+    "Floors": "22",
+    "Habitable floors": "17",
+    "Sanctioned apartments": "66",
+    "Closed parking spaces": "131"
+  },
+  "P51800077483": {
+    "name": "RAHEJA ANTARES - TOWER A",
+    "source": "https://www.squareyards.com/mumbai-residential-property/k-raheja-antares/308049/project/rera/p51800077483",
+    "Registered area": "5,783.6 m²",
+    "Registered buildings": "1",
+    "Floors": "35",
+    "Habitable floors": "34",
+    "Sanctioned apartments": "196",
+    "Closed parking spaces": "451"
+  },
+  "P51800079836": {
+    "name": "RAHEJA ANTARES - TOWER B",
+    "source": "https://www.squareyards.com/mumbai-residential-property/k-raheja-antares/308049/project/rera/p51800079836",
+    "Registered area": "6,706.56 m²",
+    "Registered buildings": "1",
+    "Floors": "34",
+    "Habitable floors": "32",
+    "Sanctioned apartments": "289",
+    "Closed parking spaces": "478"
+  },
+  "P51900034288": {
+    "name": "RAHEJA MODERN VIVAREA SOUTH TOWER",
+    "source": "https://www.squareyards.com/mumbai-residential-property/k-raheja-vivarea/28107/project/rera/p51900034288",
+    "Registered area": "12,601.99 m²",
+    "Registered buildings": "1",
+    "Floors": "53",
+    "Habitable floors": "41",
+    "Sanctioned apartments": "152",
+    "Closed parking spaces": "435"
+  },
+  "P51800051079": {
+    "name": "MAESTRO",
+    "source": "https://www.squareyards.com/mumbai-residential-property/k-raheja-maestro/225701/project/rera/p51800051079",
+    "Registered area": "3,278.2 m²",
+    "Registered buildings": "1",
+    "Floors": "15",
+    "Habitable floors": "12",
+    "Sanctioned apartments": "35",
+    "Closed parking spaces": "114"
+  }
+}

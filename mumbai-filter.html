@@ -1,0 +1,23 @@
+<script>document.addEventListener("DOMContentLoaded",()=>{
+(()=>{
+ const get=id=>document.getElementById(id);
+ const fields=['mq','md','ma','mbeds'].map(get),cards=[...document.querySelectorAll('#bl-list article')];
+ const params=new URLSearchParams(location.search);
+ fields[0].value=params.get('q')||'';
+ fields[1].value=params.get('developer')||'';
+ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
+ function update(){
+   const [q,d,l,b]=fields.map(el=>el.value);
+   let count=0;
+   cards.forEach((card,i)=>{
+     const v=card.dataset;
+     card.hidden=!!((d&&v.dev!==d)||(l&&v.area!==l)||(b&&!v.beds.split(' ').includes(b.split(' ')[0]))||!q.trim().split(/\s+/).every(word=>norm(data[i].join(' ')).includes(norm(word))));
+     if(!card.hidden)count++;
+   });
+   get('mcount').textContent=count?count+(count===1?' project':' projects'):'No matches. Try fewer filters.';
+ }
+ fields.forEach(f=>f.addEventListener('input',update));
+ get('mreset').onclick=()=>{fields.forEach(f=>f.value='');update();history.replaceState(null,'',location.pathname)};
+ update();
+})();
+});</script>

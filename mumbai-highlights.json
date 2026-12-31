@@ -1,0 +1,542 @@
+{
+  "Lodha Bellevue": {
+    "area": "Mahalaxmi",
+    "metric": "Development area",
+    "value": "7 acres",
+    "description": "Landscaped gardens sit between the residential towers. The Maulana Azad Road approach connects the property to the Mahalaxmi station area and the Lower Parel office district.",
+    "features": [
+      "Landscaped gardens between towers",
+      "Access via Maulana Azad Road"
+    ]
+  },
+  "Lodha Vero": {
+    "area": "Matunga",
+    "metric": "Site area",
+    "value": "About 1.2 acres",
+    "description": "The homes open onto large decks along the Bhaudaji Road corridor. Matunga’s Central Railway station and the Five Gardens neighbourhood are useful reference points for a visit.",
+    "features": [
+      "Large private decks",
+      "Bhaudaji Road near Five Gardens"
+    ]
+  },
+  "Lodha Acenza": {
+    "area": "Andheri",
+    "metric": "Residential wings",
+    "value": "A and B",
+    "description": "The two wings feature apartments with balconies in Gundavali. This location gives residents a choice between the Western Express Highway and the metro interchange for trips across Andheri.",
+    "features": [
+      "Apartments with balconies",
+      "Gundavali metro interchange"
+    ]
+  },
+  "Lodha Riservo": {
+    "area": "Vikhroli",
+    "metric": "Development area",
+    "value": "5 acres",
+    "description": "More than three quarters of the site is described as open or green space. The grounds sit beside the Vikhroli mangroves, with views towards the creek from select homes.",
+    "features": [
+      "Over 75% open and green space",
+      "Creek views from select homes"
+    ]
+  },
+  "Lodha Altus": {
+    "area": "Borivali West",
+    "metric": "Neighbourhood",
+    "value": "Saibaba Nagar",
+    "description": "The development combines three and four-bedroom residences with select penthouses. Saibaba Nagar sits between the shopping streets of Borivali West and the north–south routes along SV Road and Link Road.",
+    "features": [
+      "Select penthouses",
+      "Access to SV Road and Link Road"
+    ]
+  },
+  "Lodha Divino": {
+    "area": "Matunga",
+    "metric": "Development area",
+    "value": "10 acres",
+    "description": "The landscaped grounds occupy a site at the junction of Bhaudaji Road and Shastri Road. Residential buildings share garden areas, with road access towards the Eastern Express Highway.",
+    "features": [
+      "Shared garden spaces",
+      "Bhaudaji Road at Shastri Road"
+    ]
+  },
+  "Lodha Sea Face": {
+    "area": "Worli",
+    "metric": "Home feature",
+    "value": "Wraparound decks",
+    "description": "Large-format apartments face the Worli seafront. The decks extend the living areas outdoors, with the direction and extent of the sea view varying by residence.",
+    "features": [
+      "Seafront residences",
+      "Sea views vary by orientation"
+    ]
+  },
+  "Oberoi Elysian": {
+    "area": "Goregaon",
+    "metric": "Wider township",
+    "value": "Oberoi Garden City",
+    "description": "The towers form part of a mixed-use township with a school, offices and a shopping centre. The Western Express Highway runs alongside the development, with Aarey’s green belt to the east.",
+    "features": [
+      "School and shopping within the township",
+      "Western Express Highway access"
+    ]
+  },
+  "Oberoi Sky City – Tower H": {
+    "area": "Borivali East",
+    "metric": "Wider development",
+    "value": "About 25 acres",
+    "description": "Tower H forms part of Sky City, a mixed-use development with a mall alongside the residential towers. The national park and the Western Express Highway mark opposite sides of this part of Borivali.",
+    "features": [
+      "Mall within the development",
+      "Near Sanjay Gandhi National Park"
+    ]
+  },
+  "Godrej Avenue Eleven": {
+    "area": "Mahalaxmi",
+    "metric": "Approach road",
+    "value": "Dr E Moses Road",
+    "description": "Four-bedroom residences are paired with shared leisure spaces including a pool and lounge. The location connects to the Mahalaxmi transit hub and the commercial streets of Worli.",
+    "features": [
+      "Swimming pool and residents’ lounge",
+      "Mahalaxmi transit connections"
+    ]
+  },
+  "Godrej Nurture": {
+    "area": "Bhandup",
+    "metric": "Approach road",
+    "value": "LBS Marg",
+    "description": "The project offers two and three-bedroom homes in a multi-tower development. Nahur station provides a suburban rail option alongside the road corridor towards Mulund and Powai.",
+    "features": [
+      "Multiple residential towers",
+      "Rail access via Nahur station"
+    ]
+  },
+  "Godrej Skyshore": {
+    "area": "Versova",
+    "metric": "Residential towers",
+    "value": "2",
+    "description": "Towers A and B stand off Popco Colony Road. Published plans include a 1,577 sq ft three-bedroom layout and larger four-bedroom options, with different carpet areas by tower.",
+    "features": [
+      "3 BHK plan · 1,577 sq ft",
+      "4 BHK options in Towers A and B"
+    ]
+  },
+  "Godrej Horizon": {
+    "area": "Wadala",
+    "metric": "Site area",
+    "value": "About 4.5 acres",
+    "description": "The development sits on Rafi Ahmed Kidwai Road in Azad Nagar. Published layouts include two-bedroom homes around 777–836 sq ft and three-bedroom options starting around 1,001 sq ft.",
+    "features": [
+      "2 BHK plans · 777–836 sq ft",
+      "3 BHK plans from about 1,001 sq ft"
+    ]
+  },
+  "Godrej Vistas": {
+    "area": "Vikhroli",
+    "metric": "Sample 2 BHK carpet area",
+    "value": "844–856 sq ft",
+    "description": "The development faces the Eastern Express Highway corridor. Published three-bedroom plans include 985 and 1,196 sq ft options, so the layout name matters when comparing quotes.",
+    "features": [
+      "3 BHK plans · 985 and 1,196 sq ft",
+      "Eastern Express Highway access"
+    ]
+  },
+  "Godrej Reserve": {
+    "area": "Kandivali",
+    "metric": "Open space",
+    "value": "About 6 acres",
+    "description": "Landscaped areas extend over two levels at this Akurli Road development. The residential towers sit east of the Western Express Highway, with access towards the Akurli metro corridor.",
+    "features": [
+      "Landscaping across two levels",
+      "Akurli Road approach"
+    ]
+  },
+  "Godrej Five Gardens": {
+    "area": "Matunga",
+    "metric": "3 BHK carpet area",
+    "value": "About 1,040–1,044 sq ft",
+    "description": "The three-bedroom plans have a narrow range of carpet areas. The surrounding Five Gardens district links Matunga’s residential streets with the schools and colleges of Dadar and Wadala.",
+    "features": [
+      "Five Gardens neighbourhood",
+      "Access towards Dadar and Wadala"
+    ]
+  },
+  "Godrej Bliss": {
+    "area": "Kandivali",
+    "metric": "Open space",
+    "value": "About 1.5 acres",
+    "description": "The homes include decks, with shared amenities distributed across three levels. The project is on the Akurli Cross Road side of Kandivali East.",
+    "features": [
+      "Amenities across three levels",
+      "Homes with decks"
+    ]
+  },
+  "Godrej Sky Terraces": {
+    "area": "Chembur",
+    "metric": "Approach road",
+    "value": "Deonar Farm Road",
+    "description": "The larger homes take their design cues from bungalows, with outdoor living areas and shared leisure facilities including an infinity pool. The site is in the Deonar part of Chembur.",
+    "features": [
+      "Bungalow-style layouts",
+      "Infinity swimming pool"
+    ]
+  },
+  "Hiranandani Empress Hill": {
+    "area": "Powai",
+    "metric": "Residential wings",
+    "value": "A, B, C and D",
+    "description": "The four wings are part of Hiranandani Gardens. Residents share the wider Powai neighbourhood with schools, medical facilities, shops and the offices around Central Avenue.",
+    "features": [
+      "Part of Hiranandani Gardens",
+      "Central Avenue offices and shops"
+    ]
+  },
+  "L&T Elixir Reserve": {
+    "area": "Powai",
+    "metric": "Development area",
+    "value": "12.64 acres",
+    "description": "The wider development comprises eight towers off Saki Vihar Road. The address sits between the employment centres of Powai and the business districts around Andheri East.",
+    "features": [
+      "Eight towers across the development",
+      "Saki Vihar Road approach"
+    ]
+  },
+  "L&T Ahana": {
+    "area": "Malad East",
+    "metric": "Metro access",
+    "value": "Kurar station",
+    "description": "The homes include decks, with shared spaces for swimming, exercise and outdoor play. The project fronts the Western Express Highway near the Kurar metro stop.",
+    "features": [
+      "Homes with decks",
+      "Pool and outdoor play spaces"
+    ]
+  },
+  "L&T The Gateway": {
+    "area": "Sewri",
+    "metric": "Clubhouse",
+    "value": "Sky clubhouse",
+    "description": "The elevated clubhouse includes spaces for exercise, swimming and dining. The Sewri location offers access towards the Eastern Freeway and the Mumbai end of Atal Setu.",
+    "features": [
+      "Swimming, fitness and dining spaces",
+      "Access towards Atal Setu"
+    ]
+  },
+  "L&T Island Cove": {
+    "area": "Mahim",
+    "metric": "2 BHK carpet area",
+    "value": "681–881 sq ft",
+    "description": "The development includes two and three-bedroom homes in Mahim. The larger three-bedroom plans start around 1,042 sq ft, with the neighbourhood connecting Bandra and central Mumbai.",
+    "features": [
+      "3 BHK plans from about 1,042 sq ft",
+      "Mahim Junction rail access"
+    ]
+  },
+  "Kalpataru Azuro": {
+    "area": "Malabar Hill",
+    "metric": "Residence count",
+    "value": "14 homes",
+    "description": "The small collection on Nepean Sea Road includes single-level apartments and five-bedroom duplexes. The surrounding streets lead towards Priyadarshini Park and the western edge of Malabar Hill.",
+    "features": [
+      "Single-level homes and duplexes",
+      "Nepean Sea Road address"
+    ]
+  },
+  "Kalpataru Verbina": {
+    "area": "JVLR",
+    "metric": "Shared facilities",
+    "value": "Mini theatre and gym",
+    "description": "The project focuses on 3.5-bedroom homes along the Jogeshwari–Vikhroli Link Road. Shared facilities include a multipurpose play court alongside indoor fitness and entertainment spaces.",
+    "features": [
+      "Multipurpose play court",
+      "Jogeshwari–Vikhroli Link Road access"
+    ]
+  },
+  "Kalpataru Advay": {
+    "area": "Borivali West",
+    "metric": "Development area",
+    "value": "About 6.1 acres",
+    "description": "The project near Don Bosco School offers several apartment sizes, with two-bedroom layouts starting around 780 sq ft. Both the suburban railway and the western metro corridor serve the wider area.",
+    "features": [
+      "2 BHK plans from about 780 sq ft",
+      "Near Don Bosco School"
+    ]
+  },
+  "Kalpataru Vian": {
+    "area": "Andheri West",
+    "metric": "Outdoor space",
+    "value": "Private decks",
+    "description": "The Lokhandwala development includes large apartments with decks and shared rooftop spaces. The neighbourhood connects to the New Link Road corridor via the streets around the market.",
+    "features": [
+      "Shared rooftop spaces",
+      "New Link Road access"
+    ]
+  },
+  "Kalpataru Privé": {
+    "area": "Altamount",
+    "metric": "Home types",
+    "value": "Apartments and duplexes",
+    "description": "The development on Altamount Road includes large single-level homes and duplexes. Shared leisure spaces include a temperature-controlled pool and a separate children’s pool.",
+    "features": [
+      "Temperature-controlled pool",
+      "Separate children’s pool"
+    ]
+  },
+  "Kalpataru Amare": {
+    "area": "Juhu",
+    "metric": "Approach road",
+    "value": "Gulmohar Road",
+    "description": "The site is on Juhu’s Gulmohar Road near the cross streets leading towards the beach. The rooftop includes a pool and lounge, with additional indoor fitness amenities.",
+    "features": [
+      "Rooftop pool and lounge",
+      "Indoor fitness facilities"
+    ]
+  },
+  "Rustomjee Vista Bay": {
+    "area": "Sewri",
+    "metric": "Carpet area",
+    "value": "805–1,372 sq ft",
+    "description": "The two and three-bedroom layouts span a wide range of sizes. The Parel Extension location gives access to the eastern waterfront and the hospital district around Parel.",
+    "features": [
+      "Access towards the eastern waterfront",
+      "Near Parel’s hospital district"
+    ]
+  },
+  "Rustomjee Stella": {
+    "area": "Bandra East",
+    "metric": "Site area",
+    "value": "About half an acre",
+    "description": "The development combines compact two and three-bedroom apartments with shared fitness and rooftop spaces. Its Bandra East address puts the BKC office district on the same side of the railway.",
+    "features": [
+      "Shared fitness and rooftop spaces",
+      "Access to Bandra Kurla Complex"
+    ]
+  },
+  "Rustomjee Cliff Tower": {
+    "area": "Bandra West",
+    "metric": "Homes per floor",
+    "value": "4",
+    "description": "The Mount Mary Road tower includes large four and five-bedroom homes and penthouses. The hillside location is close to the basilica and the Bandstand promenade.",
+    "features": [
+      "Penthouse layouts",
+      "Mount Mary Road address"
+    ]
+  },
+  "Rustomjee The Panorama": {
+    "area": "Pali Hill",
+    "metric": "4 BHK carpet area",
+    "value": "2,537 sq ft",
+    "description": "The four-bedroom residences on Nargis Dutt Road are complemented by a separate garden villa layout. The Pali Hill streets connect to both Carter Road and the shops along Linking Road.",
+    "features": [
+      "Separate garden villa layout",
+      "Nargis Dutt Road address"
+    ]
+  },
+  "Rustomjee Ozone Skye": {
+    "area": "Goregaon West",
+    "metric": "Carpet area",
+    "value": "693–976 sq ft",
+    "description": "The two and three-bedroom homes are part of the Ozone development around the SV Road and Goregaon–Mulund Link Road junction. Different stacks offer different room proportions.",
+    "features": [
+      "Part of the Ozone development",
+      "SV Road and Goregaon–Mulund Link Road"
+    ]
+  },
+  "Rustomjee Crescent": {
+    "area": "Pali Hill",
+    "metric": "Community spaces",
+    "value": "About 1.2 acres",
+    "description": "The building has three residences per typical floor. Shared landscaped areas sit within the Pali Hill neighbourhood, between Bandra and Khar’s suburban railway stations.",
+    "features": [
+      "Three homes per typical floor",
+      "Rail access via Bandra and Khar Road"
+    ]
+  },
+  "Rustomjee Balmoral Golf Links": {
+    "area": "Chembur",
+    "metric": "Homes per typical floor",
+    "value": "2",
+    "description": "The homes are arranged in pairs on typical floors. Landscaped grounds and central greens form the focus of the development near the golf course in Chembur.",
+    "features": [
+      "Central greens and landscaped grounds",
+      "Near the Chembur golf course"
+    ]
+  },
+  "Rustomjee Ocean Vista": {
+    "area": "Versova",
+    "metric": "Residence count",
+    "value": "28 homes",
+    "description": "The single-building project has large seafront apartments with outdoor decks. The Versova end of the metro line connects the neighbourhood to Andheri and Ghatkopar.",
+    "features": [
+      "Single residential building",
+      "Seafront apartments with decks"
+    ]
+  },
+  "Rustomjee 180 Bayview": {
+    "area": "Matunga West",
+    "metric": "Site area",
+    "value": "About 1.5 acres",
+    "description": "Two residential wings offer a mix of two, three and four-bedroom plans. The address is on the western side of Matunga, with Matunga Road station on the Western Railway line.",
+    "features": [
+      "Two residential wings",
+      "Western Railway via Matunga Road"
+    ]
+  },
+  "Shapoorji Pallonji Nine Arcs": {
+    "area": "Santacruz",
+    "metric": "Residence count",
+    "value": "137 homes",
+    "description": "The tower combines apartments with commercial premises. Its Santacruz East location provides access to the Santacruz–Chembur Link Road for journeys towards BKC and the eastern suburbs.",
+    "features": [
+      "Residential and commercial premises",
+      "Santacruz–Chembur Link Road access"
+    ]
+  },
+  "Shapoorji Pallonji BKC 9": {
+    "area": "Bandra East",
+    "metric": "Building height",
+    "value": "20 floors",
+    "description": "The development offers two and three-bedroom apartments in the Kherwadi area. The Western Express Highway and the BKC approach roads are the main routes to compare during peak hours.",
+    "features": [
+      "Kherwadi neighbourhood",
+      "Access to BKC and Western Express Highway"
+    ]
+  },
+  "Shapoorji Pallonji One Hills": {
+    "area": "Kandivali",
+    "metric": "Residential towers",
+    "value": "2",
+    "description": "The paired towers stand on a site of about two acres in Samata Nagar. The project offers several distinct three-bedroom floor plans as well as larger four-bedroom homes.",
+    "features": [
+      "Site area · About 2 acres",
+      "Multiple three-bedroom floor plans"
+    ]
+  },
+  "Birla Anayu": {
+    "area": "Malabar Hill",
+    "metric": "Floor layout",
+    "value": "One home per floor",
+    "description": "A single residence occupies each residential floor, with large windows towards the Arabian Sea. This part of Malabar Hill connects to both Nepean Sea Road and the Walkeshwar side of the hill.",
+    "features": [
+      "Large windows facing the Arabian Sea",
+      "Access towards Walkeshwar"
+    ]
+  },
+  "Silas at Birla Niyaara": {
+    "area": "Worli",
+    "metric": "Wider development",
+    "value": "14 acres",
+    "description": "Silas is a residential tower within Birla Niyaara. Its four and five-bedroom homes share the larger development’s landscaped grounds and leisure facilities in Worli.",
+    "features": [
+      "Part of Birla Niyaara",
+      "Shared gardens and leisure facilities"
+    ]
+  },
+  "Prestige Nautilus": {
+    "area": "Worli",
+    "metric": "Residential wings",
+    "value": "N1 and N2",
+    "description": "The two high-rise wings have different apartment counts and layouts. The address sits in the Worli corridor between the seafront and the office districts of Lower Parel.",
+    "features": [
+      "Different layouts in each wing",
+      "Between the seafront and Lower Parel"
+    ]
+  },
+  "Prestige Ocean Towers": {
+    "area": "Girgaon",
+    "metric": "Carpet area",
+    "value": "2,263–3,527 sq ft",
+    "description": "Large apartments with sea-facing decks are planned along Maharshi Karve Road near Charni Road. The project overlooks the Girgaon side of Marine Drive.",
+    "features": [
+      "Sea-facing decks",
+      "Near Girgaon Chowpatty"
+    ]
+  },
+  "Bellanza at The Prestige City": {
+    "area": "Mulund",
+    "metric": "Project phases",
+    "value": "2",
+    "description": "Bellanza is part of The Prestige City off Agrawal Road. Two and three-bedroom apartments are arranged around landscaped podiums, with shared gardens and recreation spaces.",
+    "features": [
+      "Landscaped podiums and gardens",
+      "Access via Agrawal Road"
+    ]
+  },
+  "Runwal Malabar": {
+    "area": "Malabar Hill",
+    "metric": "Residence count",
+    "value": "10 homes",
+    "description": "This small residential development occupies roughly a quarter acre in Malabar Hill. The limited number of homes distinguishes it from the larger tower complexes along the coast.",
+    "features": [
+      "Site area · About a quarter acre",
+      "Malabar Hill neighbourhood"
+    ]
+  },
+  "Runwal Auris": {
+    "area": "Malad West",
+    "metric": "Building height",
+    "value": "58 storeys",
+    "description": "The Auris development includes large deck apartments and shared open spaces above the parking podium. The Malad West address is close to the New Link Road commercial corridor.",
+    "features": [
+      "Large apartments with decks",
+      "Shared spaces above the parking podium"
+    ]
+  },
+  "Runwal Raaya": {
+    "area": "Worli",
+    "metric": "Landscaped space",
+    "value": "About 2.5 acres",
+    "description": "The homes have private entrance lobbies and outdoor decks. Shared gardens and wellness spaces sit between the towers, with Phoenix Palladium and Lower Parel nearby.",
+    "features": [
+      "Private entrance lobbies",
+      "Outdoor decks and shared gardens"
+    ]
+  },
+  "Runwal Sanctuary": {
+    "area": "Mulund",
+    "metric": "Development area",
+    "value": "6 acres",
+    "description": "Five towers are arranged around shared outdoor spaces off LBS Marg. The development includes a clubhouse of about 15,000 sq ft and landscaped walking areas.",
+    "features": [
+      "Five residential towers",
+      "Clubhouse · About 15,000 sq ft"
+    ]
+  },
+  "Raheja Amaltis": {
+    "area": "Sion",
+    "metric": "Development area",
+    "value": "About 2 acres",
+    "description": "The site is beside the BKC connector in Sion. Shared facilities extend to the rooftop, including an infinity pool, with views towards the business district from select homes.",
+    "features": [
+      "Rooftop infinity pool",
+      "Beside the BKC connector"
+    ]
+  },
+  "Raheja Antares": {
+    "area": "Kanjurmarg",
+    "metric": "Road junction",
+    "value": "JVLR and LBS Marg",
+    "description": "The residences include wide balconies and a choice of three-bedroom layouts. The road junction links the eastern suburbs with Powai’s offices and the western suburbs.",
+    "features": [
+      "Wide balconies",
+      "Choice of three-bedroom layouts"
+    ]
+  },
+  "Raheja Modern Vivarea – South Tower": {
+    "area": "Mahalaxmi",
+    "metric": "Phase",
+    "value": "South Tower",
+    "description": "The South Tower is one of two towers at Modern Vivarea. The project includes three and four-bedroom homes near the racecourse, with shared sports and fitness facilities.",
+    "features": [
+      "Two towers in the wider development",
+      "Shared sports and fitness facilities"
+    ]
+  },
+  "Raheja Maestro": {
+    "area": "Juhu",
+    "metric": "Approach road",
+    "value": "Juhu Tara Road",
+    "description": "The project combines four-bedroom residences with shared spaces spread between the lower levels and roof terrace. Juhu Tara Road runs south towards Santacruz and the beach.",
+    "features": [
+      "Roof terrace and shared amenities",
+      "Access towards Juhu Beach"
+    ]
+  }
+}
